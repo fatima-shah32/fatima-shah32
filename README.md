@@ -68,6 +68,3 @@ DevOps (Junior level)
 GitHub: https://github.com/fatima-shah32
 
 ⭐ Always learning, building, and improving. there 👋
-
-- ⚡ Fun fact: ...
--->
